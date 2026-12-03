@@ -1,0 +1,11 @@
+customer_id,first_name,last_name,email,phone,country,created_date,_load_timestamp,_load_date,_source_name,is_active,_layer
+1,John,Smith,john.smith@email.com,555-0101,USA,2023-01-15,2026-12-03 17:45:01.212338,2026-12-03,incremental_load,1,silver
+2,Sarah,Johnson,sarah.johnson@email.com,555-0102,USA,2023-02-20,2026-12-03 17:45:01.212338,2026-12-03,incremental_load,1,silver
+3,Michael,Brown,michael.brown@email.com,555-0103,Canada,2023-03-10,2026-12-03 17:45:01.212338,2026-12-03,incremental_load,1,silver
+4,Emma,Davis,emma.davis@email.com,,UK,2023-04-05,2026-12-03 17:45:01.212338,2026-12-03,incremental_load,1,silver
+5,Robert,Wilson,robert.wilson@email.com,555-0105,USA,2023-05-12,2026-12-03 17:45:01.212338,2026-12-03,incremental_load,1,silver
+6,Lisa,Anderson,lisa.anderson@email.com,555-0106,Australia,2023-06-08,2026-12-03 17:45:01.212338,2026-12-03,incremental_load,1,silver
+7,James,Martinez,james.martinez@email.com,,USA,2023-07-14,2026-12-03 17:45:01.212338,2026-12-03,incremental_load,1,silver
+8,Maria,Garcia,maria.garcia@email.com,555-0108,Spain,2023-08-22,2026-12-03 17:45:01.212338,2026-12-03,incremental_load,1,silver
+9,David,Thompson,david.thompson@email.com,555-0109,USA,2023-09-18,2026-12-03 17:45:01.212338,2026-12-03,incremental_load,1,silver
+10,Jennifer,Lee,jennifer.lee@email.com,555-0110,Singapore,2023-10-25,2026-12-03 17:45:01.212338,2026-12-03,incremental_load,1,silver

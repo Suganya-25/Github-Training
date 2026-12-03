@@ -1,0 +1,11 @@
+customer_id,first_name,last_name,email,country,surrogate_key,_valid_from,_valid_to
+1,John,Smith,john.smith@email.com,USA,1,2026-12-03 17:45:01.238178,
+2,Sarah,Johnson,sarah.johnson@email.com,USA,2,2026-12-03 17:45:01.238178,
+3,Michael,Brown,michael.brown@email.com,Canada,3,2026-12-03 17:45:01.238178,
+4,Emma,Davis,emma.davis@email.com,UK,4,2026-12-03 17:45:01.238178,
+5,Robert,Wilson,robert.wilson@email.com,USA,5,2026-12-03 17:45:01.238178,
+6,Lisa,Anderson,lisa.anderson@email.com,Australia,6,2026-12-03 17:45:01.238178,
+7,James,Martinez,james.martinez@email.com,USA,7,2026-12-03 17:45:01.238178,
+8,Maria,Garcia,maria.garcia@email.com,Spain,8,2026-12-03 17:45:01.238178,
+9,David,Thompson,david.thompson@email.com,USA,9,2026-12-03 17:45:01.238178,
+10,Jennifer,Lee,jennifer.lee@email.com,Singapore,10,2026-12-03 17:45:01.238178,

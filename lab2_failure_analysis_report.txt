@@ -1,0 +1,41 @@
+
+================================================================================
+LAB 2: PIPELINE FAILURE ANALYSIS
+================================================================================
+
+SCENARIO: Duplicate Key Violation in Silver Layer
+--------------------------------------------------------------------------------
+
+WHAT HAPPENED:
+During deduplication, duplicate customer records were not properly removed.
+This creates data integrity issues and will cause downstream failures.
+
+FAILURE DETAILS:
+  - Total records before dedup: 10
+  - Total records after failure: 12
+  - Unique customer_ids: 10
+  - Duplicate records: 2
+
+QUALITY CHECK RESULTS:
+  - Row count: 12 records
+  - Duplicate check: FAIL - 2 duplicates found
+
+ROOT CAUSES:
+Silver layer deduplication failed - ROW_NUMBER() logic not applied
+
+IMPACT ANALYSIS:
+  - Silver layer duplicates found
+  - Cascading failures will occur in Gold layer
+  - Data quality degradation: HIGH
+
+REMEDIATION PLAN:
+1. Remove duplicate records using ROW_NUMBER()
+2. Re-run quality checks
+3. Reconcile all layers
+4. Update checkpoint
+5. Restart pipeline
+
+STATUS: FAILURE DETECTED and DIAGNOSED
+RESOLUTION: See remediation script above
+
+================================================================================
