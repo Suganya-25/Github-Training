@@ -1,0 +1,15 @@
+{
+  "last_load_date": "2026-12-04",
+  "source_customers": {
+    "last_max_created_date": "2026-04-10",
+    "records_loaded": 100
+  },
+  "source_orders": {
+    "last_max_order_date": "2026-06-21",
+    "records_loaded": 500
+  },
+  "source_products": {
+    "last_update": "2026-12-04",
+    "records_loaded": 50
+  }
+}
